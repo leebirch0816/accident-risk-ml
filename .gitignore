@@ -1,0 +1,17 @@
+# venv / cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data & outputs
+data/
+kaggle_competition/data/
+*.zip
+*.png
+*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

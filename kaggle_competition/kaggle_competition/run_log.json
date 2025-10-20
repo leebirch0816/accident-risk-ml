@@ -1,0 +1,7 @@
+{
+  "best_model": "HISTGBDT",
+  "cv_rmse": 0.05628446916938172,
+  "time": "Sun Oct 19 16:08:41 2025",
+  "csv": "C:\\Task\\accident-risk-ml\\kaggle_competition\\kaggle_competition\\submission.csv",
+  "zip": "C:\\Task\\accident-risk-ml\\kaggle_competition\\kaggle_competition\\submission.zip"
+}
